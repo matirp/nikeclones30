@@ -1,0 +1,150 @@
+/* Nike Wishlist Styles */
+
+.wishlist-main-title {
+  font-family: var(--font-heading, 'Inter', sans-serif);
+  font-weight: 800;
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.wishlist-subtitle {
+  font-size: 0.95rem;
+  color: var(--nike-gray-dark, #7E7E7E);
+  margin-bottom: 30px;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.wishlist-card {
+  background-color: var(--nike-bg, #FFFFFF);
+  border: none;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.wishlist-card.removing {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.wishlist-img-wrapper {
+  background-color: var(--nike-gray-light, #F5F5F5);
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%; /* 1:1 Aspect Ratio */
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.wishlist-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.wishlist-card:hover .wishlist-img {
+  transform: scale(1.05);
+}
+
+.btn-wishlist-remove {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--nike-white, #FFFFFF);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nike-dark, #111111);
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: var(--transition-smooth, all 0.2s ease);
+  z-index: 10;
+}
+
+.btn-wishlist-remove:hover {
+  background-color: var(--nike-gray-light, #F5F5F5);
+  transform: scale(1.08);
+}
+
+.wishlist-details {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.wishlist-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--nike-dark, #111111);
+  margin-bottom: 4px;
+}
+
+.wishlist-name a:hover {
+  text-decoration: underline;
+}
+
+.wishlist-cat {
+  font-size: 0.85rem;
+  color: var(--nike-gray-dark, #7E7E7E);
+  margin-bottom: 8px;
+}
+
+.wishlist-price {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--nike-dark, #111111);
+  margin-bottom: 16px;
+}
+
+.btn-wishlist-add-cart {
+  background-color: transparent;
+  color: var(--nike-dark, #111111);
+  border: 1px solid var(--nike-gray-medium, #E5E5E5);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition-smooth, all 0.2s ease);
+  width: 100%;
+  margin-top: auto;
+}
+
+.btn-wishlist-add-cart:hover {
+  border-color: var(--nike-dark, #111111);
+  background-color: var(--nike-dark, #111111);
+  color: var(--nike-white, #FFFFFF);
+}
+
+/* Empty State */
+.wishlist-empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.wishlist-empty-icon {
+  font-size: 4rem;
+  color: var(--nike-gray-medium, #E5E5E5);
+  margin-bottom: 20px;
+}

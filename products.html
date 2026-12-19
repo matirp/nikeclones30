@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Shoes | Nike India Clone</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link href="css/style-updated.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="utility-header d-none d-lg-flex justify-content-end align-items-center">
+    <div class="utility-links d-flex align-items-center">
+      <a href="#">Help</a>
+      <span class="utility-divider">|</span>
+      <a href="signup.html">Sign Up</a>
+      <span class="utility-divider">|</span>
+      <a href="login.html">Log In</a>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-nike sticky-top" id="mainNavbar">
+    <div class="container-fluid px-0">
+
+      <a class="navbar-brand navbar-brand-nike" href="index.html">
+        <svg viewBox="135.5 361.38 1000 356.39" xmlns="http://www.w3.org/2000/svg" style="height: 24px; fill: #111111;">
+          <path d="M245.8075 717.62406c-29.79588-1.1837-54.1734-9.3368-73.23459-24.4796-3.63775-2.8928-12.30611-11.5663-15.21427-15.2245-7.72958-9.7193-12.98467-19.1785-16.48977-29.6734-10.7857-32.3061-5.23469-74.6989 15.87753-121.2243 18.0765-39.8316 45.96932-79.3366 94.63252-134.0508 7.16836-8.0511 28.51526-31.5969 28.65302-31.5969.051 0-1.11225 2.0153-2.57652 4.4694-12.65304 21.1938-23.47957 46.158-29.37751 67.7703-9.47448 34.6785-8.33163 64.4387 3.34693 87.5151 8.05611 15.898 21.86731 29.6684 37.3979 37.2806 27.18874 13.3214 66.9948 14.4235 115.60699 3.2245 3.34694-.7755 169.19363-44.801 368.55048-97.8366 199.35686-53.0408 362.49439-96.4029 362.51989-96.3672.056.046-463.16259 198.2599-703.62654 301.0914-38.08158 16.2806-48.26521 20.3928-66.16827 26.6785-45.76525 16.0714-86.76008 23.7398-119.89779 22.4235z"/>
+        </svg>
+      </a>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              New & Featured
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">New Arrivals</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">Best Sellers</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">Latest Releases</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="products.html?gender=Men" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Men
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Men">All Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Men">Running Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Men">Jordan Collection</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Men">Gym & Training</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="products.html?gender=Women" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Women
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Women">All Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Women">Running Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Women">Workout & Gym</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Women">Slides & Sandals</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Kids
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Kids">All Kids' Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Kids">Boys' Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html?gender=Kids">Girls' Shoes</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Jordan
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">All Jordan Shoes</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">Jordan Retro High</a></li>
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">Jordan Mid & Low</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-nike dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Sale
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item dropdown-item-nike" href="products.html">All Sale Items</a></li>
+              <li><a class="dropdown-item dropdown-item-nike text-danger" href="products.html">Special Discounts</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <div class="d-flex align-items-center">
+
+        <div class="nike-search-container d-none d-lg-block">
+          <i class="bi bi-search nike-search-icon"></i>
+          <input type="text" class="nike-search-input" placeholder="Search" id="searchInputFieldDesktop">
+        </div>
+
+        <a href="#" class="nav-icon-link d-lg-none" id="searchToggleBtn" aria-label="Search">
+          <i class="bi bi-search"></i>
+        </a>
+
+        <a href="wishlist.html" class="nav-icon-link" aria-label="Wishlist">
+          <i class="bi bi-heart"></i>
+        </a>
+
+        <a href="cart.html" class="nav-icon-link" aria-label="Cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge" id="cartBadgeCount">0</span>
+        </a>
+
+        <button class="navbar-toggler navbar-toggler-nike ms-2 d-lg-none" type="button" id="mobileMenuToggler" aria-label="Toggle navigation">
+          <span class="bi bi-list"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-overlay-bar" id="searchOverlayBar">
+      <div class="search-input-group input-group">
+        <input type="text" class="form-control" placeholder="Search shoes..." id="searchInputField">
+        <button class="btn btn-outline-secondary" type="button" id="searchSubmitBtn">Search</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nike-promo-banner text-center">
+    <p class="promo-text-main m-0">Enjoy 10% Off On The Nike App. Use: APP10</p>
+    <p class="promo-text-sub m-0">
+      <a href="#" class="text-decoration-underline text-dark me-2">Download Now</a>
+      <a href="#" class="text-decoration-underline text-dark">T&Cs</a>
+    </p>
+  </div>
+
+  <main class="container-fluid my-4 px-lg-5">
+    <div class="row">
+
+      <div class="col-12 products-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <h1 class="nike-heading m-0">All Shoes (<span id="productsCountText">14</span>)</h1>
+        <div>
+          <label for="productSorter" class="visually-hidden">Sort By</label>
+          <select class="form-select sort-select" id="productSorter">
+            <option value="default" selected>Sort By: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+
+      <div class="col-lg-3 d-none d-lg-block filter-sidebar">
+
+        <div class="filter-group">
+          <h3 class="filter-group-title">Gender</h3>
+          <div class="form-check mb-2">
+            <input class="form-check-input gender-filter-cb" type="checkbox" value="Men" id="cbMen">
+            <label class="form-check-label fw-medium" for="cbMen">Men</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input gender-filter-cb" type="checkbox" value="Women" id="cbWomen">
+            <label class="form-check-label fw-medium" for="cbWomen">Women</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input gender-filter-cb" type="checkbox" value="Kids" id="cbKids">
+            <label class="form-check-label fw-medium" for="cbKids">Kids</label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3 class="filter-group-title">Shop by Price</h3>
+          <div class="form-check mb-2">
+            <input class="form-check-input price-filter-cb" type="checkbox" value="under-3000" id="cbPrice1">
+            <label class="form-check-label fw-medium" for="cbPrice1">Under ₹3,000</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input price-filter-cb" type="checkbox" value="3000-6000" id="cbPrice2">
+            <label class="form-check-label fw-medium" for="cbPrice2">₹3,000 – ₹6,000</label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input price-filter-cb" type="checkbox" value="above-6000" id="cbPrice3">
+            <label class="form-check-label fw-medium" for="cbPrice3">Above ₹6,000</label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3 class="filter-group-title">Size (UK)</h3>
+          <div class="filter-size-grid">
+            <button class="btn-size-filter" data-size="6">6</button>
+            <button class="btn-size-filter" data-size="7">7</button>
+            <button class="btn-size-filter" data-size="8">8</button>
+            <button class="btn-size-filter" data-size="9">9</button>
+            <button class="btn-size-filter" data-size="10">10</button>
+            <button class="btn-size-filter" data-size="11">11</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 d-lg-none mobile-filter-accordion">
+        <div class="accordion" id="mobileFiltersAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="mobileFilterHeading">
+              <button class="accordion-button collapsed fw-bold text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#mobileFilterCollapse" aria-expanded="false" aria-controls="mobileFilterCollapse">
+                <i class="bi bi-sliders me-2"></i> Filter & Size Options
+              </button>
+            </h2>
+            <div id="mobileFilterCollapse" class="accordion-collapse collapse" aria-labelledby="mobileFilterHeading" data-bs-parent="#mobileFiltersAccordion">
+              <div class="accordion-body row">
+
+                <div class="col-md-4 col-12 mb-3">
+                  <h4 class="filter-group-title mt-0">Gender</h4>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input gender-filter-cb-mobile" type="checkbox" value="Men" id="cbMenMobile">
+                    <label class="form-check-label" for="cbMenMobile">Men</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input gender-filter-cb-mobile" type="checkbox" value="Women" id="cbWomenMobile">
+                    <label class="form-check-label" for="cbWomenMobile">Women</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input gender-filter-cb-mobile" type="checkbox" value="Kids" id="cbKidsMobile">
+                    <label class="form-check-label" for="cbKidsMobile">Kids</label>
+                  </div>
+                </div>
+
+                <div class="col-md-4 col-12 mb-3">
+                  <h4 class="filter-group-title mt-0">Shop by Price</h4>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input price-filter-cb-mobile" type="checkbox" value="under-3000" id="cbPrice1Mobile">
+                    <label class="form-check-label" for="cbPrice1Mobile">Under ₹3,000</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input price-filter-cb-mobile" type="checkbox" value="3000-6000" id="cbPrice2Mobile">
+                    <label class="form-check-label" for="cbPrice2Mobile">₹3,000 – ₹6,000</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input price-filter-cb-mobile" type="checkbox" value="above-6000" id="cbPrice3Mobile">
+                    <label class="form-check-label" for="cbPrice3Mobile">Above ₹6,000</label>
+                  </div>
+                </div>
+
+                <div class="col-md-4 col-12 mb-3">
+                  <h4 class="filter-group-title mt-0">Size (UK)</h4>
+                  <div class="filter-size-grid">
+                    <button class="btn-size-filter" data-size="6">6</button>
+                    <button class="btn-size-filter" data-size="7">7</button>
+                    <button class="btn-size-filter" data-size="8">8</button>
+                    <button class="btn-size-filter" data-size="9">9</button>
+                    <button class="btn-size-filter" data-size="10">10</button>
+                    <button class="btn-size-filter" data-size="11">11</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-9 col-12">
+        <div class="row g-4" id="productsListingGrid">
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="13995" data-sizes="8,9,10">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=1">
+                  <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" alt="Nike Air Max Dn" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=1">Nike Air Max Dn</a></h4>
+                <p class="product-category">Men's Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹13,995</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="1">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Women" data-price="11995" data-sizes="6,7,8">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=2">
+                  <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=600&auto=format&fit=crop" alt="Nike Pegasus 41" class="product-img">
+                </a>
+                <span class="product-badge-sale">New</span>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=2">Nike Pegasus 41</a></h4>
+                <p class="product-category">Women's Running Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹11,995</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="2">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="9695" data-sizes="7,8,9,10,11">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=3">
+                  <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=600&auto=format&fit=crop" alt="Nike Air Force 1 '07" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=3">Nike Air Force 1 '07</a></h4>
+                <p class="product-category">Men's Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹9,695</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="3">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="8295" data-sizes="8,9,10">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=4">
+                  <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=600&auto=format&fit=crop" alt="Nike Dunk Low" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=4">Nike Dunk Low</a></h4>
+                <p class="product-category">Men's Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹8,295</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="4">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="22795" data-sizes="9,10">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=5">
+                  <img src="https://images.unsplash.com/photo-1620138546344-7b2c08516edc?q=80&w=600&auto=format&fit=crop" alt="Nike Vaporfly 3" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=5">Nike Vaporfly 3</a></h4>
+                <p class="product-category">Men's Road Racing Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹22,795</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="5">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="16995" data-sizes="8,9,10,11">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=6">
+                  <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=600&auto=format&fit=crop" alt="Air Jordan 1 Retro High" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=6">Air Jordan 1 Retro High</a></h4>
+                <p class="product-category">Men's Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹16,995</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="6">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Women" data-price="5995" data-sizes="6,7,8">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=7">
+                  <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=600&auto=format&fit=crop" alt="Nike Court Vision Low" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=7">Nike Court Vision Low</a></h4>
+                <p class="product-category">Women's Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹5,995</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="7">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Kids" data-price="3695" data-sizes="6,7">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=8">
+                  <img src="https://images.unsplash.com/photo-1579338559194-a162d19bf892?q=80&w=600&auto=format&fit=crop" alt="Nike Revolution 7" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=8">Nike Revolution 7</a></h4>
+                <p class="product-category">Kids' Running Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹3,695</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="8">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Women" data-price="7495" data-sizes="6,7,8">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=9">
+                  <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?q=80&w=600&auto=format&fit=crop" alt="Nike Zoom Bella 6" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=9">Nike Zoom Bella 6</a></h4>
+                <p class="product-category">Women's Workout Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹7,495</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="9">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="6495" data-sizes="8,9,10,11">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=10">
+                  <img src="https://images.unsplash.com/photo-1514989940723-e8e5163ccbe8?q=80&w=600&auto=format&fit=crop" alt="Nike Juniper Trail 2" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=10">Nike Juniper Trail 2</a></h4>
+                <p class="product-category">Men's Trail Running Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹6,495</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="10">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Kids" data-price="2995" data-sizes="6,7">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=11">
+                  <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=600&auto=format&fit=crop" alt="Nike Flex Runner 3" class="product-img">
+                </a>
+                <span class="product-badge-sale">Sale</span>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=11">Nike Flex Runner 3</a></h4>
+                <p class="product-category">Kids' Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹2,995</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="11">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Women" data-price="5495" data-sizes="7,8,9">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=12">
+                  <img src="https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?q=80&w=600&auto=format&fit=crop" alt="Nike Interact Run" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=12">Nike Interact Run</a></h4>
+                <p class="product-category">Women's Road Running Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹5,495</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="12">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Kids" data-price="3295" data-sizes="6,7,8">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=13">
+                  <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=600&auto=format&fit=crop" alt="Nike Air Max SC" class="product-img">
+                </a>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=13">Nike Air Max SC</a></h4>
+                <p class="product-category">Kids' Shoes</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹3,295</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="13">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 product-item-card reveal-item"
+               data-gender="Men" data-price="2495" data-sizes="8,9,10">
+            <div class="card product-card">
+              <div class="product-img-wrapper">
+                <a href="product-detail.html?id=14">
+                  <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?q=80&w=600&auto=format&fit=crop" alt="Nike Club Defender" class="product-img">
+                </a>
+                <span class="product-badge-sale">Sale</span>
+              </div>
+              <div class="product-card-body">
+                <h4 class="product-name"><a href="product-detail.html?id=14">Nike Club Defender</a></h4>
+                <p class="product-category">Men's Slides</p>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="product-price">₹2,495</span>
+                </div>
+                <div class="product-cart-reveal">
+                  <button class="btn btn-nike-add-cart btn-add-to-cart-dummy" data-id="14">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-nike">
+    <div class="container-fluid px-0">
+      <div class="row g-4 justify-content-between">
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="footer-column-heading">Get Help</h5>
+          <ul class="footer-link-list">
+            <li><a href="#">Order Status</a></li>
+            <li><a href="#">Delivery & Shipping</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">Payment Options</a></li>
+            <li><a href="#">Contact Nike</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="footer-column-heading">About Nike</h5>
+          <ul class="footer-link-list">
+            <li><a href="#">News & Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Investors</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Nike Membership</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="footer-column-heading">Shop Nike</h5>
+          <ul class="footer-link-list">
+            <li><a href="products.html?gender=Men">Men's Shoes</a></li>
+            <li><a href="products.html?gender=Women">Women's Shoes</a></li>
+            <li><a href="products.html?gender=Kids">Kids' Shoes</a></li>
+            <li><a href="products.html">All Accessories</a></li>
+            <li><a href="products.html">Special Discounts</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <h5 class="footer-column-heading">Keep in Touch</h5>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-icon d-inline-flex justify-content-center align-items-center" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-icon d-inline-flex justify-content-center align-items-center" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-icon d-inline-flex justify-content-center align-items-center" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-icon d-inline-flex justify-content-center align-items-center" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>
+          <span>&copy; 2026 Nike, Inc. All Rights Reserved.</span>
+        </div>
+        <div class="d-flex gap-4">
+          <a href="#">Terms of Sale</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Nike Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

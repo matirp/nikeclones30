@@ -1,0 +1,14 @@
+# Large local media (exceeds GitHub's 100 MB limit)
+*.mp4
+*.mov
+*.avi
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Build / staging output
+_site/
